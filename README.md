@@ -12,3 +12,7 @@ Wymagania funkcjonalne realizowane w ramach projektu:
 - Użytkownik wybiera wielkość planszy
 - Pojedyńcze pola są powiązane w sekcje
 - Sekcje są powiązane w plansze
+- W danej sekcji nie mogą się powielać te same cyfry
+- Plansza jest podzielona na wiersze i kolumny
+- Te same cyfry nie mogą się powielać w wierszu oraz kolumnie
+- Pola przechowują pojedyńcze cyfry
