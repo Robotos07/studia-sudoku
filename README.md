@@ -10,3 +10,5 @@ Wymagania funkcjonalne realizowane w ramach projektu:
 - System podświetla źle wpisane cyfry
 - Użytkownik wchodzi w interakcje ze systemem za pomocą interfejsu graficznego
 - Użytkownik wybiera wielkość planszy
+- Pojedyńcze pola są powiązane w sekcje
+- Sekcje są powiązane w plansze
