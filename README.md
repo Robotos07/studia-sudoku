@@ -13,6 +13,7 @@ Wymagania funkcjonalne realizowane w ramach projektu:
 - Użytkownik wprowadza wartość do pola
 - Użytkownik usuwa wartość z pola
 - System podświetla źle wpisane cyfry
-- System zapisuje stan gry
-- System odczytuje stan gry
+- Użytkownik zapisuje stan gry
+- Użytkownik odczytuje stan gry
 - System potrafi automatycznie rozwiązać sudoku
+- Użytkownik rozpczyna gre
