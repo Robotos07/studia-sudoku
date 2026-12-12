@@ -5,7 +5,7 @@ Wymagania funkcjonalne realizowane w ramach projektu:
 - Plansza składa się z sekcji
 - Sekcja składa się z pól
 - Pola przechowują pojedyńcze cyfry
-- Te same cyfry nie mogą się powielać w wierszu oraz kolumnie
+- Te same cyfry nie mogą się powielać w wierszu oraz kolumnie planszy
 - W danej sekcji nie mogą się powielać te same cyfry
 - Użytkownik wchodzi w interakcje ze systemem za pomocą interfejsu graficznego
 - Użytkownik wybiera wielkość planszy
